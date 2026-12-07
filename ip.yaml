@@ -1,6 +1,6 @@
 name: to2610-gpu
 version: 0.1.0
-spec: '0.1'
+spec: '0.3'
 kind: ip
 lang: verilog
 identity:
